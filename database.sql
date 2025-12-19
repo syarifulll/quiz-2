@@ -7,8 +7,9 @@ CREATE TABLE products (
     name VARCHAR(255) NOT NULL,
     price DECIMAL(10,2) NOT NULL,
     stock INT NOT NULL DEFAULT 0
+    description text DEFAULT NULL
 );
 
-INSERT INTO `products` (`id`, `name`, `price`, `stock`) VALUES
-(1, 'Produk c', 1000.00, 5),
-(2, 'Produk B', 2000.00, 10);
+INSERT INTO `products` (`id`, `name`, `price`, `stock`, `description`) VALUES
+(1, 'Produk K', 1000.00, 5, ''),
+(2, 'Produk B', 2000.00, 10, '');
